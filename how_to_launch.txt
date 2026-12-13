@@ -1,0 +1,21 @@
+Po raz pierwszy:
+  Mac/Linux: 
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+    python gaze_tracker.py
+
+  Windows:
+    python -m venv .venv
+    .venv\Scripts\activate
+    pip install -r requirements.txt
+    python gaze_tracker.py
+
+Kazdy nastepny raz:
+  Mac/Linux: 
+    source .venv/bin/activate
+    python gaze_tracker.py
+
+  Windows:
+    .venv\Scripts\activate
+    python gaze_tracker.py
